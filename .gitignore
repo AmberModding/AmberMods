@@ -1,4 +1,5 @@
-/build*/
+build*/
+as.predefined
 /dist/
 .vscode/
 .idea/

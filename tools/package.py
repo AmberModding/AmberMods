@@ -17,7 +17,7 @@ def main():
     for manifest in sorted(ROOT.glob("mods/*/mod.json")):
         mod = json.loads(manifest.read_text(encoding="utf-8"))
         out = DIST / "mods" / mod["id"]
-        shutil.copytree(manifest.parent, out, ignore=shutil.ignore_patterns("src"))
+        shutil.copytree(manifest.parent, out, ignore=shutil.ignore_patterns("src", "build", "CMakeLists.txt", "as.predefined"))
         for lib in mod["native"]:
             (out / lib).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(build / Path(lib).name, out / lib)

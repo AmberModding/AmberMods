@@ -26,6 +26,8 @@ python tools/package.py
 
 Copy the folders from `dist/mods` to `ArkMods` on the device.
 
+Every folder in `mods` is also a CMake project of its own.
+
 ## License
 
 [GPL-3.0](LICENSE)
