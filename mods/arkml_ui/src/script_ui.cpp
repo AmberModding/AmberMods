@@ -23,7 +23,7 @@
 //   w.Image("icon.png", 96, 96);                         // from the mod folder
 //   c.Visible = false; c.Enabled = false; c.Color(1, 0.5f, 0.5f); c.Remove(); w.Clear(); w.ActiveTab = 1;
 //
-// 1.3: windows made in the UE 4.17 editor (Widget Blueprints cooked into the mod's pak, tools/ue):
+// 1.3: windows made in the UE 4.17 editor (Widget Blueprints cooked into the mod's pak):
 //   UI::Widget hud = UI::LoadWidget("/Game/Mods/MyMod/W_Menu");   // class W_Menu_C, kept until unload
 //   hud.OnClick("OkButton", function() { hud.Hide(); });          // names from the editor's Hierarchy
 //   hud.SetText("Title", "Hello"); hud.GetText("Title"); hud.SetVisible("Panel", false);
