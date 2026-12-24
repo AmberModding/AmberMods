@@ -1,7 +1,7 @@
 {
   "id": "arkml.modmenu",
   "name": "Mod Menu",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The MODS screen: enable, remove and view mods; MODS entry in the main menu and in game.",
   "authors": [
     "ArkModLoader"
